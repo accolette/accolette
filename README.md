@@ -42,24 +42,9 @@ _That’s exactly what I’m looking for in this profession._
 ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) 
 ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) 
 
-<div style="display: flex; gap: 10px; flex-wrap: wrap;">
+|  |  |
+|---------------|----------------|
+| <img src="https://denvercoder1-github-readme-stats.vercel.app/api/top-langs/?username=accolette&langs_count=8&layout=compact&theme=react&border_color=7F3FBF&bg_color=0D1117&title_color=F85D7F&icon_color=F8D866" height="192"/> | <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=accolette&theme=radical" height="192"/> |
 
-  <a href="https://github.com/accolette">
-    <img 
-      alt="Top Languages" 
-      src="https://denvercoder1-github-readme-stats.vercel.app/api/top-langs/?username=accolette&langs_count=8&layout=compact&theme=react&border_color=7F3FBF&bg_color=0D1117&title_color=F85D7F&icon_color=F8D866" 
-      height="192px" 
-      style="flex: 1;" />
-  </a>
-
-  <a href="https://github.com/accolette">
-    <img 
-      alt="GitHub Profile Details" 
-      src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=accolette&theme=radical" 
-      height="192px" 
-      style="flex: 1;" />
-  </a>
-
-</div>
 
 
