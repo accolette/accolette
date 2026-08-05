@@ -7,8 +7,8 @@ _Full-Stack Developer in training_
 🧠 J'aime résoudre, tester, apprendre et voir des résultats concrets  
 _I build, test and solve problems to create concrete results_  
 
-🚀 Je développe actuellement des projets full-stack avec Node.js, React et PostgreSQL  
-_Currently building full-stack projects with Node.js, React and PostgreSQL_
+🚀 Actuellement en stage de fin de formation chez WP Syntex, où je contribue au développement de Polylang (PHP/WordPress)  
+_Currently doing my final internship at WP Syntex, contributing to Polylang (PHP/WordPress)_
 
 <details>
 <summary> ➕ <h2>  About Me:</h2> </summary>
@@ -23,6 +23,8 @@ Ce que j’aime dans le développement ? **Chercher, tester, comprendre, résoud
 _Être utile, apprendre, comprendre et accompagner chaque sujet avec une vision globale._  
 _Et c’est exactement ce que je cherche dans ce métier._
 
+J'ai obtenu mon Titre Professionnel Concepteur Développeur d'Applications (CDA) chez O'clock. Je suis actuellement en stage de fin de formation chez **WP Syntex**, où je participe au développement et à la maintenance de **Polylang**, l'un des principaux plugins multilingues pour WordPress. J'y développe de nouvelles fonctionnalités et corrige des anomalies en PHP et JavaScript, dans le respect des bonnes pratiques (POO, qualité de code, revues de code), et je contribue à la mise en place de tests automatisés (PHPUnit, Playwright) pour prévenir les régressions. C'est l'occasion pour moi de découvrir et monter en compétence sur PHP et l'écosystème WordPress.
+
 <br>
 
 After a career change, I worked as a director and executive producer in the video industry.  
@@ -33,6 +35,8 @@ This journey helped me develop **strong listening skills, a consulting mindset**
 What I enjoy about development? **Exploring, testing, understanding, solving — and building tangible results.**  
 _Being useful, learning, understanding, and guiding each project with a holistic vision._  
 _That’s exactly what I’m looking for in this profession._
+
+I earned my Concepteur Développeur d'Applications (CDA) professional certification at O'clock. I'm currently doing my final internship at **WP Syntex**, contributing to **Polylang**, one of the leading multilingual plugins for WordPress. I develop new features and fix bugs in PHP and JavaScript, following good development practices (OOP, code quality, code reviews), and I help set up automated tests (PHPUnit, Playwright) to prevent regressions. This is where I'm discovering and building my skills in PHP and the WordPress ecosystem.
 
 </details>
 
@@ -57,6 +61,8 @@ _That’s exactly what I’m looking for in this profession._
 ![Express](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB)
 ![Sequelize](https://img.shields.io/badge/sequelize-%2352B0E7.svg?style=for-the-badge&logo=sequelize&logoColor=white)
 ![GraphQL](https://img.shields.io/badge/graphql-E10098?style=for-the-badge&logo=graphql&logoColor=white)
+![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white)
+![WordPress](https://img.shields.io/badge/wordpress-%2321759B.svg?style=for-the-badge&logo=wordpress&logoColor=white)
 
 ### Database
 ![PostgreSQL](https://img.shields.io/badge/postgresql-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
@@ -69,12 +75,12 @@ _That’s exactly what I’m looking for in this profession._
 ![CI/CD](https://img.shields.io/badge/CI/CD-blue?style=for-the-badge)
 ![MVC](https://img.shields.io/badge/Architecture-MVC-green?style=for-the-badge)
 
-
+### Testing
+![Vitest](https://img.shields.io/badge/vitest-%236E9F18.svg?style=for-the-badge&logo=vitest&logoColor=white)
+![PHPUnit](https://img.shields.io/badge/phpunit-%23366488.svg?style=for-the-badge&logo=php&logoColor=white)
+![Playwright](https://img.shields.io/badge/playwright-%232EAD33.svg?style=for-the-badge&logo=playwright&logoColor=white)
 
 <p align="center">
 <img src="https://denvercoder1-github-readme-stats.vercel.app/api/top-langs/?username=accolette&langs_count=8&layout=compact&theme=react&border_color=7F3FBF&bg_color=0D1117&title_color=F85D7F&icon_color=F8D866" height="192"/>
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=accolette&theme=radical" height="192"/>
 </p>
-
-
-
