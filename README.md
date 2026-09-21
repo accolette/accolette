@@ -2,18 +2,18 @@
 
 🎥 De la vidéo au développement web  
 _From video production to web development_  
-💻 Développeuse FullStack en reconversion   
-_Full-Stack Developer in training_  
+💻 Développeuse Web FullStack  
+_Full-Stack Web Developer_  
 🧠 J'aime résoudre, tester, apprendre et voir des résultats concrets  
 _I build, test and solve problems to create concrete results_  
 
-🚀 Actuellement en stage de fin de formation chez WP Syntex, où je contribue au développement de Polylang (PHP/WordPress)  
-_Currently doing my final internship at WP Syntex, contributing to Polylang (PHP/WordPress)_
+Développeuse PHP / JavaScript / React | WordPress chez WP Syntex, où je contribue au développement de Polylang (PHP/WordPress)  
+_Currently working at WP Syntex as a PHP / JavaScript / React | WordPress Developer, contributing to Polylang (PHP/WordPress)_
 
 <details>
 <summary> ➕ <h2>  About Me:</h2> </summary>
 
-En reconversion pro pour être **développeuse FullStack !**
+En reconversion pro, je suis aujourd'hui **développeuse FullStack !**
 
 Auparavant, j’ai été directrice et productrice exécutive dans le monde de la vidéo. 
 **J’ai commencé comme faiseuse** : cadreuse, monteuse et motion designer, **puis j’ai évolué vers le pilotage de productions complètes**, de la gestion financière au développement de projets, tout en restant connectée aux aspects créatifs.
@@ -23,7 +23,7 @@ Ce que j’aime dans le développement ? **Chercher, tester, comprendre, résoud
 _Être utile, apprendre, comprendre et accompagner chaque sujet avec une vision globale._  
 _Et c’est exactement ce que je cherche dans ce métier._
 
-J'ai obtenu mon Titre Professionnel Concepteur Développeur d'Applications (CDA) chez O'clock. Je suis actuellement en stage de fin de formation chez **WP Syntex**, où je participe au développement et à la maintenance de **Polylang**, l'un des principaux plugins multilingues pour WordPress. J'y développe de nouvelles fonctionnalités et corrige des anomalies en PHP et JavaScript, dans le respect des bonnes pratiques (POO, qualité de code, revues de code), et je contribue à la mise en place de tests automatisés (PHPUnit, Playwright) pour prévenir les régressions. C'est l'occasion pour moi de découvrir et monter en compétence sur PHP et l'écosystème WordPress.
+J'ai obtenu mon Titre Professionnel Concepteur Développeur d'Applications (CDA) chez O'clock. Je travaille actuellement chez **WP Syntex** en tant que **Développeuse PHP / JavaScript / React | WordPress**, où je participe au développement et à la maintenance de **Polylang**, l'un des principaux plugins multilingues pour WordPress. J'y développe de nouvelles fonctionnalités et corrige des anomalies en PHP et JavaScript, dans le respect des bonnes pratiques (POO, qualité de code, revues de code), et je contribue à la mise en place de tests automatisés (PHPUnit, Playwright) pour prévenir les régressions. Je continue à monter en compétence sur PHP et l'écosystème WordPress.
 
 <br>
 
@@ -36,7 +36,7 @@ What I enjoy about development? **Exploring, testing, understanding, solving —
 _Being useful, learning, understanding, and guiding each project with a holistic vision._  
 _That’s exactly what I’m looking for in this profession._
 
-I earned my Concepteur Développeur d'Applications (CDA) professional certification at O'clock. I'm currently doing my final internship at **WP Syntex**, contributing to **Polylang**, one of the leading multilingual plugins for WordPress. I develop new features and fix bugs in PHP and JavaScript, following good development practices (OOP, code quality, code reviews), and I help set up automated tests (PHPUnit, Playwright) to prevent regressions. This is where I'm discovering and building my skills in PHP and the WordPress ecosystem.
+I earned my Concepteur Développeur d'Applications (CDA) professional certification at O'clock. I currently work at **WP Syntex** as a **PHP / JavaScript / React | WordPress Developer**, contributing to **Polylang**, one of the leading multilingual plugins for WordPress. I develop new features and fix bugs in PHP and JavaScript, following good development practices (OOP, code quality, code reviews), and I help set up automated tests (PHPUnit, Playwright) to prevent regressions. I keep building my skills in PHP and the WordPress ecosystem.
 
 </details>
 
