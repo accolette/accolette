@@ -1,35 +1,18 @@
-# 👋 Bonjour / Hi, I'm Aurore
+# 👋 Bonjour, I'm Aurore
 
-🎥 De la vidéo au développement web  
-_From video production to web development_  
-💻 Développeuse Web FullStack  
-_Full-Stack Web Developer_  
-🧠 J'aime résoudre, tester, apprendre et voir des résultats concrets  
-_I build, test and solve problems to create concrete results_  
+From video production to web development  
+Full-Stack Web Developer  
+I build, test and solve problems to create concrete results  
 
-Développeuse PHP / JavaScript / React | WordPress chez WP Syntex, où je contribue au développement de Polylang (PHP/WordPress)  
-_Currently working at WP Syntex as a PHP / JavaScript / React | WordPress Developer, contributing to Polylang (PHP/WordPress)_
+Currently working at WP Syntex as a PHP / JavaScript / React | WordPress Developer, contributing to Polylang (PHP/WordPress)
 
 <details>
 <summary> ➕ <h2>  About Me:</h2> </summary>
 
-En reconversion pro, je suis aujourd'hui **développeuse FullStack !**
-
-Auparavant, j’ai été directrice et productrice exécutive dans le monde de la vidéo. 
-**J’ai commencé comme faiseuse** : cadreuse, monteuse et motion designer, **puis j’ai évolué vers le pilotage de productions complètes**, de la gestion financière au développement de projets, tout en restant connectée aux aspects créatifs.
-
-Ce parcours m’a permis de développer **une écoute fine, un sens du conseil**, et un goût prononcé pour **la résolution concrète de problèmes et le travail en équipe**.  
-Ce que j’aime dans le développement ? **Chercher, tester, comprendre, résoudre — et voir un résultat concret.**  
-_Être utile, apprendre, comprendre et accompagner chaque sujet avec une vision globale._  
-_Et c’est exactement ce que je cherche dans ce métier._
-
-J'ai obtenu mon Titre Professionnel Concepteur Développeur d'Applications (CDA) chez O'clock. Je travaille actuellement chez **WP Syntex** en tant que **Développeuse PHP / JavaScript / React | WordPress**, où je participe au développement et à la maintenance de **Polylang**, l'un des principaux plugins multilingues pour WordPress. J'y développe de nouvelles fonctionnalités et corrige des anomalies en PHP et JavaScript, dans le respect des bonnes pratiques (POO, qualité de code, revues de code), et je contribue à la mise en place de tests automatisés (PHPUnit, Playwright) pour prévenir les régressions. Je continue à monter en compétence sur PHP et l'écosystème WordPress.
-
-<br>
-
 After a career change, I worked as a director and executive producer in the video industry.  
-**I started as a hands-on creator**: camera operator, editor, and motion designer,  
-**then moved on to managing full productions**, from financial oversight to project development, while staying closely connected to the creative process.
+
+**I started as a hands-on creator**: camera operator, editor, and motion designer.  
+**Then moved on to managing full productions**, from financial oversight to project development, while staying closely connected to the creative process.
 
 This journey helped me develop **strong listening skills, a consulting mindset**, and a real appetite for **practical problem-solving and teamwork**.  
 What I enjoy about development? **Exploring, testing, understanding, solving — and building tangible results.**  
