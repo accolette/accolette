@@ -64,6 +64,6 @@ I earned my Concepteur Développeur d'Applications (CDA) professional certificat
 ![Playwright](https://img.shields.io/badge/playwright-%232EAD33.svg?style=for-the-badge&logo=playwright&logoColor=white)
 
 <p align="center">
-<img src="https://denvercoder1-github-readme-stats.vercel.app/api/top-langs/?username=accolette&langs_count=8&layout=compact&theme=react&border_color=7F3FBF&bg_color=0D1117&title_color=F85D7F&icon_color=F8D866" height="192"/>
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=accolette&langs_count=8&layout=compact&theme=react&border_color=7F3FBF&bg_color=0D1117&title_color=F85D7F&icon_color=F8D866" height="192"/>
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=accolette&theme=radical" height="192"/>
 </p>
